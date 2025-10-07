@@ -1,0 +1,60 @@
+body {
+    background: #181f2a;
+    color: #fff;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 24px;
+    background: #131722;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.5);
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 32px;
+    font-weight: bold;
+}
+
+.section {
+    margin-bottom: 40px;
+    background: #181f2a;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.assignments-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.assignment-card {
+    background: #232b3b;
+    color: #fff;
+    padding: 18px 32px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    transition: background 0.2s, transform 0.2s;
+    flex: 1 1 180px;
+    text-align: center;
+}
+
+.assignment-card:hover {
+    background: #2e3a54;
+    transform: translateY(-3px) scale(1.03);
+}
